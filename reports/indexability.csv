@@ -1,0 +1,13 @@
+url,rel,score,verdict,failing
+/,index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/2023/08/04/,2023/08/04/index.html,66,NOT-INDEXABLE,canonical;sitemap;click_depth;word_count;meta_description;structured_data
+/about/,about/index.html,78,FIX-FIRST,sitemap;word_count;title;meta_description;structured_data
+/contact/,contact/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/hello-world/,hello-world/index.html,75,FIX-FIRST,sitemap;click_depth;word_count;meta_description;structured_data
+/services/,services/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/wp-json/,wp-json/index.html,57,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;title;meta_description;structured_data
+/wp-json/wp/v2/pages/59/,wp-json/wp/v2/pages/59/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/wp-json/wp/v2/pages/60/,wp-json/wp/v2/pages/60/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/wp-json/wp/v2/pages/61/,wp-json/wp/v2/pages/61/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/wp-json/wp/v2/pages/62/,wp-json/wp/v2/pages/62/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/wp-json/wp/v2/posts/1/,wp-json/wp/v2/posts/1/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
